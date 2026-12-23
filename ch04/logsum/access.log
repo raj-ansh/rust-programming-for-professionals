@@ -1,0 +1,9 @@
+2026-12-01T10:15:02Z GET /api/orders 200 35
+2026-12-01T10:15:03Z GET /api/products 200 12
+2026-12-01T10:15:04Z POST /api/orders 201 88
+2026-12-01T10:15:05Z GET /api/orders 500 1203
+2026-12-01T10:15:06Z GET /health 200 1
+this line is garbage
+2026-12-01T10:15:07Z GET /api/products 404 4
+2026-12-01T10:15:08Z GET /api/orders 200 41
+2026-12-01T10:15:09Z DELETE /api/orders/7 403 9

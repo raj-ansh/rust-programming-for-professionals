@@ -1,0 +1,13 @@
+[package]
+name = "csvstat"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+clap.workspace = true
+csvstat-core.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Description checker</title>
+</head>
+<body>
+  <h1>Description checker</h1>
+  <textarea id="input" rows="8" cols="60">Rust is fast. Rust is safe! Is Rust fun?</textarea>
+  <pre id="output"></pre>
+  <script type="module">
+    import init, { analyzeText } from "../pkg/textstats.js";
+
+    await init(); // fetches and instantiates textstats_bg.wasm
+
+    const input = document.getElementById("input");
+    const output = document.getElementById("output");
+
+    function update() {
+      const report = analyzeText(input.value);
+      output.textContent =
+        `words: ${report.words}\n` +
+        `sentences: ${report.sentences}\n` +
+        `reading time: ${report.readingSeconds} s\n` +
+        `top words: ${report.topWords().join(", ")}`;
+      report.free(); // release the Rust-side memory now
+    }
+
+    input.addEventListener("input", update);
+    update();
+  </script>
+</body>
+</html>

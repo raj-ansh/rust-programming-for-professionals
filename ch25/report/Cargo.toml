@@ -1,0 +1,11 @@
+[package]
+name = "report"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+debug = "line-tables-only"   # readable profiles at almost no cost
+
+[profile.profiling]
+inherits = "release"
+debug = true

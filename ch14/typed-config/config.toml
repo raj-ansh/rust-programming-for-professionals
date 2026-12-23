@@ -1,0 +1,16 @@
+[server]
+host = "0.0.0.0"
+port = 8080
+
+[database]
+url_env = "DATABASE_URL"   # the secret itself stays in the environment
+max_connections = 20
+
+[[warehouses]]
+code = "PNQ-1"
+city = "Pune"
+
+[[warehouses]]
+code = "BLR-2"
+city = "Bengaluru"
+capacity = 12000

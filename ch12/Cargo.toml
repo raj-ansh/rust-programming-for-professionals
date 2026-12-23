@@ -1,0 +1,31 @@
+[package]
+name = "acme-inventory"
+version = "1.4.0"                # Semantic Versioning
+edition = "2024"
+rust-version = "1.88"            # minimum supported Rust version (MSRV)
+description = "Inventory service for Acme Supplies"
+license = "MIT OR Apache-2.0"
+repository = "https://example.com/acme/inventory"  # replace with your real URL
+publish = false                  # stop accidental `cargo publish` of internal code
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+reqwest = { version = "0.13", optional = true }   # only compiled when a feature enables it
+acme-common = { path = "../acme-common" }
+
+[dev-dependencies]               # only for tests, examples and benchmarks
+proptest = "1"
+
+[features]
+default = []
+remote-sync = ["dep:reqwest"]    # `cargo build --features remote-sync`
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "warn"
+
+[profile.release]
+lto = "thin"                     # link-time optimization (Chapter 26)

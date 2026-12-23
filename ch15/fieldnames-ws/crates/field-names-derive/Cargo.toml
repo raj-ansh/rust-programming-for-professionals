@@ -1,0 +1,11 @@
+[package]
+name = "field-names-derive"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = "3"
+quote = "1"

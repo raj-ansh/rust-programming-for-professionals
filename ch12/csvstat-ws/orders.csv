@@ -1,0 +1,6 @@
+order_id,region,amount,coupon
+5001,north,49.00,
+5002,south,30.00,WINTER
+5003,north,12.50,
+5004,west,24.50,WINTER
+5005,south,73.50,SPRING

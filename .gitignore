@@ -1,0 +1,11 @@
+target/
+**/*.rs.bk
+*.db
+*.db-shm
+*.db-wal
+.env
+pkg/
+node_modules/
+__pycache__/
+*.so
+*.node

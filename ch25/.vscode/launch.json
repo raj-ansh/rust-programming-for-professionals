@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug stockctl list",
+      "cargo": { "args": ["build", "--bin=stockctl"] },
+      "args": ["list", "--low"],
+      "env": { "STOCKCTL_FILE": "${workspaceFolder}/stock.json" },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
