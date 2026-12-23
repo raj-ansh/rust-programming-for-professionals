@@ -61,6 +61,8 @@ Short examples printed in full in the book that are not part of a project are no
 - The container images (Chapters 26 and 27) and the Tauri example (Chapter 24) were not built during testing; everything else was compiled and run.
 - Timings printed in the book are from one machine. Expect different numbers on yours.
 
-## Copyright
+## License
 
-Copyright © 2026 Rajkumar Panda. All rights reserved.
+The code in this repository is released under the [MIT License](LICENSE): you may use, copy and modify it in your own projects, including commercial ones, as long as the copyright notice is kept.
+
+The book itself (text, figures and cover) is not covered by this license: Copyright © 2026 Rajkumar Panda. All rights reserved.
